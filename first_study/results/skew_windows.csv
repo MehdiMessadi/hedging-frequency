@@ -1,0 +1,8 @@
+,share_above_zero,p5,median,p95
+"plain delta, daily",0.0,0.0,0.0,0.0
+"quarter correction, daily",24.8,-15.0,-4.3,7.0
+"a third of the correction, daily",27.6,-19.2,-5.2,9.9
+"half correction, daily",33.1,-25.9,-6.0,16.3
+"full correction, daily",47.7,-37.4,-2.1,46.4
+"plain delta, band 0.10",62.0,-5.5,1.2,11.7
+"full correction, band 0.10",50.2,-36.6,0.3,52.6
