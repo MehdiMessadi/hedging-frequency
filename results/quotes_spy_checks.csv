@@ -1,0 +1,10 @@
+,ratio,low,high
+"band, period common to the three funds",1.0113,0.9989,1.0271
+"band, daily risk, period common to the three funds",1.0157,1.0090,1.0236
+"every 2 days, period common to the three funds",1.2752,1.1978,1.3316
+"band, without quarterly expiries",1.0092,0.9953,1.0287
+band with a third against daily with a third,1.0194,1.0064,1.0377
+"band with a third against daily with a third, daily risk",1.0212,1.0143,1.0292
+band against every 2 days,0.8097,0.7681,0.8700
+"band, only calls exercised early",1.0060,0.9867,1.0303
+"band, no early exercise",1.0043,0.9854,1.0277

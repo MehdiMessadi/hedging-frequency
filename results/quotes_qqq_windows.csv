@@ -1,0 +1,4 @@
+,share_above_zero,p5,median,p95
+"plain delta, band 0.10",56.9,-7.4,0.8,9.8
+"a third of the correction, daily",16.7,-16.5,-7.0,7.1
+"full correction, daily",36.9,-32.4,-7.6,32.7
